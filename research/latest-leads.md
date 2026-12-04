@@ -1,11 +1,18 @@
 # BountyPilot Research Leads
 
 Source: CISA Known Exploited Vulnerabilities catalog
-Updated: 2026-12-04T13:39:07.446386+00:00
+Updated: 2026-12-04T19:26:28.867402+00:00
 
 **Important:** These are intelligence leads, not confirmed bounty findings. Check program scope, versions and policy before any authorized research.
 
-Matching entries: 584
+Matching entries: 585
+
+## CVE-2026-139934
+- Vendor: Microsoft
+- Product: Azure API Management (APIM)
+- Date added: 2026-12-04
+- Due date: 2026-12-07
+- Description: Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.
 
 ## CVE-2026-124194
 - Vendor: Microsoft
