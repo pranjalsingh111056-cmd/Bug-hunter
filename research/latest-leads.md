@@ -1,11 +1,18 @@
 # BountyPilot Research Leads
 
 Source: CISA Known Exploited Vulnerabilities catalog
-Updated: 2026-12-07T13:40:52.934559+00:00
+Updated: 2026-12-07T19:42:59.359092+00:00
 
 **Important:** These are intelligence leads, not confirmed bounty findings. Check program scope, versions and policy before any authorized research.
 
-Matching entries: 585
+Matching entries: 586
+
+## CVE-2026-145693
+- Vendor: Microsoft
+- Product: Exchange Server
+- Date added: 2026-12-07
+- Due date: 2026-12-10
+- Description: Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.
 
 ## CVE-2026-139934
 - Vendor: Microsoft
