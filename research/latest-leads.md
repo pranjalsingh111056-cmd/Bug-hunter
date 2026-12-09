@@ -1,11 +1,18 @@
 # BountyPilot Research Leads
 
 Source: CISA Known Exploited Vulnerabilities catalog
-Updated: 2026-12-09T13:59:51.217357+00:00
+Updated: 2026-12-09T19:25:19.394158+00:00
 
 **Important:** These are intelligence leads, not confirmed bounty findings. Check program scope, versions and policy before any authorized research.
 
-Matching entries: 586
+Matching entries: 587
+
+## CVE-2026-142748
+- Vendor: Microsoft
+- Product: .NET Framework
+- Date added: 2026-12-09
+- Due date: 2026-12-12
+- Description: Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.
 
 ## CVE-2026-145693
 - Vendor: Microsoft
