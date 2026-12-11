@@ -1,11 +1,18 @@
 # BountyPilot Research Leads
 
 Source: CISA Known Exploited Vulnerabilities catalog
-Updated: 2026-12-10T14:32:22.231112+00:00
+Updated: 2026-12-11T09:16:20.851151+00:00
 
 **Important:** These are intelligence leads, not confirmed bounty findings. Check program scope, versions and policy before any authorized research.
 
-Matching entries: 587
+Matching entries: 588
+
+## CVE-2026-105519
+- Vendor: Microsoft
+- Product: Windows
+- Date added: 2026-12-10
+- Due date: 2026-12-13
+- Description: Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.
 
 ## CVE-2026-142748
 - Vendor: Microsoft
