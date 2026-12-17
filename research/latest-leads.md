@@ -1,11 +1,39 @@
 # BountyPilot Research Leads
 
 Source: CISA Known Exploited Vulnerabilities catalog
-Updated: 2026-12-16T17:19:25.265524+00:00
+Updated: 2026-12-17T00:11:32.169740+00:00
 
 **Important:** These are intelligence leads, not confirmed bounty findings. Check program scope, versions and policy before any authorized research.
 
-Matching entries: 588
+Matching entries: 592
+
+## CVE-2022-32793
+- Vendor: Apple
+- Product: Multiple Products
+- Date added: 2026-12-16
+- Due date: 2026-12-19
+- Description: Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.
+
+## CVE-2022-26771
+- Vendor: Apple
+- Product: Multiple Products
+- Date added: 2026-12-16
+- Due date: 2026-12-19
+- Description: Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.
+
+## CVE-2024-3157
+- Vendor: Google
+- Product: Chromium
+- Date added: 2026-12-16
+- Due date: 2026-12-30
+- Description: Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.
+
+## CVE-2026-145705
+- Vendor: Microsoft
+- Product: Windows
+- Date added: 2026-12-16
+- Due date: 2026-12-19
+- Description: Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.
 
 ## CVE-2026-105519
 - Vendor: Microsoft
