@@ -1,11 +1,18 @@
 # BountyPilot Research Leads
 
 Source: CISA Known Exploited Vulnerabilities catalog
-Updated: 2026-12-22T14:11:10.060910+00:00
+Updated: 2026-12-22T23:12:36.002716+00:00
 
 **Important:** These are intelligence leads, not confirmed bounty findings. Check program scope, versions and policy before any authorized research.
 
-Matching entries: 592
+Matching entries: 593
+
+## CVE-2026-145459
+- Vendor: Apple
+- Product: iOS and iPadOS
+- Date added: 2026-12-22
+- Due date: 2026-12-25
+- Description: Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.
 
 ## CVE-2022-32793
 - Vendor: Apple
@@ -2007,7 +2014,7 @@ Matching entries: 592
 - Product: PowerPoint
 - Date added: 2022-06-08
 - Due date: 2022-06-22
-- Description: Microsoft PowerPoint contains a buffer overflow vulnerability that alllows for remote code execution.
+- Description: Microsoft PowerPoint contains a buffer overflow vulnerability that allows for remote code execution.
 
 ## CVE-2009-0563
 - Vendor: Microsoft
@@ -2126,7 +2133,7 @@ Matching entries: 592
 - Product: Internet Explorer
 - Date added: 2022-05-25
 - Due date: 2022-06-15
-- Description: Microsoft Internet Explorer cotains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.
+- Description: Microsoft Internet Explorer contains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.
 
 ## CVE-2014-4077
 - Vendor: Microsoft
@@ -2581,7 +2588,7 @@ Matching entries: 592
 - Product: Internet Explorer
 - Date added: 2022-03-28
 - Due date: 2022-04-18
-- Description: The Microsoft JScript nd VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.
+- Description: The Microsoft JScript and VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.
 
 ## CVE-2016-0151
 - Vendor: Microsoft
